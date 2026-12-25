@@ -22,6 +22,8 @@ function EventCard({ event }: { event: Event }) {
         <img
           src={event.image}
           alt={event.title}
+          loading="lazy"
+          decoding="async"
           className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
         />
         <div className="absolute top-3 right-3 bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg animate-pulse">

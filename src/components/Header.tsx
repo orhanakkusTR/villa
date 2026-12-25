@@ -21,8 +21,10 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex-shrink-0">
             <img
-              src="/villa-logo.png"
+              src="/villa-logo.webp"
               alt="Villa Skeppsbron"
+              width={678}
+              height={372}
               className="h-14 w-auto"
             />
           </Link>

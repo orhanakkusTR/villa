@@ -13,7 +13,7 @@ export default function Contact() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: 'url(https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?auto=compress&cs=tinysrgb&w=1920)',
+            backgroundImage: 'url(/bg-kontakt.webp)',
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-villa-darker/80 to-villa-darker" />

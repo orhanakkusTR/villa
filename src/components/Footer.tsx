@@ -8,8 +8,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           <div>
             <img
-              src="/villa-logo.png"
+              src="/villa-logo.webp"
               alt="Villa Skeppsbron"
+              width={678}
+              height={372}
+              loading="lazy"
+              decoding="async"
               className="h-16 w-auto mb-6"
             />
             <p className="text-villa-cream/70 text-sm leading-relaxed mb-6">

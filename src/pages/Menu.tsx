@@ -57,7 +57,7 @@ export default function Menu() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: 'url(https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1920)',
+            backgroundImage: 'url(/bg-meny.webp)',
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-villa-darker/80 to-villa-darker" />
@@ -169,7 +169,7 @@ export default function Menu() {
         <div className="max-w-7xl mx-auto px-4 mt-16">
           <div className="flex justify-center">
             <div className="flex items-center gap-4 opacity-60">
-              <img src="/villa-logo.png" alt="Villa Skeppsbron" className="h-16 w-auto" />
+              <img src="/villa-logo.webp" alt="Villa Skeppsbron" className="h-16 w-auto" />
             </div>
           </div>
         </div>

@@ -26,15 +26,17 @@ function HeroSection() {
       <div
         className="absolute inset-0 bg-cover bg-center opacity-30"
         style={{
-          backgroundImage: 'url(https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=1920)',
+          backgroundImage: 'url(/bg-hero.webp)',
         }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-villa-darker/80 via-villa-darker/60 to-villa-darker" />
 
       <div className="relative z-10 text-center px-6 max-w-3xl md:max-w-5xl mx-auto pt-20 w-full">
         <img
-          src="/villa-logo.png"
+          src="/villa-logo.webp"
           alt="Villa Skeppsbron"
+          width={678}
+          height={372}
           className="mx-auto h-28 sm:h-40 md:h-56 w-auto mb-6 md:mb-8 animate-fade-in"
         />
         <h1 className="font-display text-2xl sm:text-3xl md:text-5xl text-villa-cream mb-6 leading-tight md:whitespace-nowrap">
@@ -118,8 +120,12 @@ function AboutSection() {
           <div className="relative">
             <div className="aspect-[4/5] overflow-hidden">
               <img
-                src="/gorsel.jpg"
+                src="/gorsel.webp"
                 alt="Restaurang Villa Skeppsbron"
+                width={582}
+                height={719}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -191,19 +197,19 @@ function FeaturesSection() {
 function AtmosphereSection() {
   const images = [
     {
-      url: '/1.jpg',
+      url: '/1.webp',
       alt: 'Villa Skeppsbron atmosfär 1',
     },
     {
-      url: '/2.jpg',
+      url: '/2.webp',
       alt: 'Villa Skeppsbron atmosfär 2',
     },
     {
-      url: '/3.jpg',
+      url: '/3.webp',
       alt: 'Villa Skeppsbron atmosfär 3',
     },
     {
-      url: '/4.jpg',
+      url: '/4.webp',
       alt: 'Villa Skeppsbron atmosfär 4',
     },
   ];
@@ -223,6 +229,10 @@ function AtmosphereSection() {
               <img
                 src={image.url}
                 alt={image.alt}
+                width={640}
+                height={640}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
             </div>
@@ -239,7 +249,7 @@ function CTASection() {
       <div
         className="absolute inset-0 bg-cover bg-center opacity-20"
         style={{
-          backgroundImage: 'url(https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg?auto=compress&cs=tinysrgb&w=1920)',
+          backgroundImage: 'url(/bg-cta.webp)',
         }}
       />
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
