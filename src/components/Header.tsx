@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone } from 'lucide-react';
+import { Menu, X, Phone, CalendarCheck } from 'lucide-react';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -65,12 +65,31 @@ export default function Header() {
             </a>
           </div>
 
-          <button
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 text-villa-cream"
-          >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          <div className="md:hidden flex items-center gap-1">
+            <a
+              href="tel:026-102000"
+              aria-label="Ring oss"
+              className="p-2.5 text-villa-cream hover:text-villa-gold transition-colors"
+            >
+              <Phone className="w-5 h-5" />
+            </a>
+            <Link
+              to="/boka-bord"
+              aria-label="Boka bord"
+              onClick={() => setIsMenuOpen(false)}
+              className="p-2.5 text-villa-gold hover:text-villa-gold/80 transition-colors"
+            >
+              <CalendarCheck className="w-5 h-5" />
+            </Link>
+            <button
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="Meny"
+              aria-expanded={isMenuOpen}
+              className="p-2.5 text-villa-cream"
+            >
+              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
 
